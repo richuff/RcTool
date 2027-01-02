@@ -1,4 +1,4 @@
-import 'Music.dart';
+import 'music.dart';
 
 /// 一次实际播放行为的历史记录。
 class PlayHistory {
