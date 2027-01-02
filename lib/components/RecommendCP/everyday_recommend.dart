@@ -10,7 +10,7 @@ import 'package:rctool/widget/slide_fade_in.dart';
 import 'package:rctool/widget/song_actions_sheet.dart';
 import 'package:rctool/widget/song_row.dart';
 
-import '../../repository/entity/Music.dart';
+import '../../repository/entity/music.dart';
 import '../../repository/entity/musicEntity/music_list.dart';
 import '../../repository/entity/recommend_history.dart';
 
