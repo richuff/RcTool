@@ -1,5 +1,5 @@
 import 'package:rctool/repository/SqlLiteConn/index.dart';
-import 'package:rctool/repository/entity/Music.dart';
+import 'package:rctool/repository/entity/music.dart';
 import 'package:rctool/repository/entity/recommend_history.dart';
 import 'package:sqflite/sqflite.dart';
 
