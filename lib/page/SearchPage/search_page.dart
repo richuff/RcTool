@@ -4,7 +4,7 @@ import 'package:rctool/controller/music_controller.dart';
 import 'package:rctool/controller/wallpaper_controller.dart';
 import 'package:rctool/feature/theme/type_value.dart';
 import 'package:rctool/repository/SqlLiteConn/music_conn.dart';
-import 'package:rctool/repository/entity/Music.dart';
+import 'package:rctool/repository/entity/music.dart';
 import 'package:rctool/widget/BackGround/back_ground_enum.dart';
 import 'package:rctool/widget/wallpaper_image.dart';
 import 'package:rctool/widget/play_all_button.dart';
