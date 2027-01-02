@@ -1,6 +1,6 @@
 import 'package:sqflite/sqflite.dart';
 
-import '../entity/Music.dart';
+import '../entity/music.dart';
 import '../entity/play_history.dart';
 import 'index.dart';
 
