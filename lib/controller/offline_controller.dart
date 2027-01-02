@@ -4,7 +4,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../feature/theme/type_value.dart';
 import '../repository/SqlLiteConn/music_conn.dart';
-import '../repository/entity/Music.dart';
+import '../repository/entity/music.dart';
 import '../utils/cache_size.dart';
 import '../utils/size_format.dart';
 
