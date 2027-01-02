@@ -5,7 +5,7 @@ import 'package:get/get.dart';
 import 'package:rctool/constant/playlist_const.dart';
 import 'package:rctool/repository/SqlLiteConn/favorite_conn.dart';
 import 'package:rctool/repository/SqlLiteConn/playlist_conn.dart';
-import 'package:rctool/repository/entity/Music.dart';
+import 'package:rctool/repository/entity/music.dart';
 import 'package:rctool/repository/entity/playlist.dart';
 import 'package:rctool/routers/route_path.dart';
 import 'package:rctool/widget/app_scaffold.dart';
