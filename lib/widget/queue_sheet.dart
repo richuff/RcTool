@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:rctool/controller/music_controller.dart';
-import 'package:rctool/repository/entity/Music.dart';
+import 'package:rctool/repository/entity/music.dart';
 
 /// @ClassName QueueSheet
 /// @Description 当前播放歌单面板：从播放页底部直接弹出，不再跳转到独立页面。
