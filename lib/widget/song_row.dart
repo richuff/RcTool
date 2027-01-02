@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:rctool/controller/offline_controller.dart';
-import 'package:rctool/repository/entity/Music.dart';
+import 'package:rctool/repository/entity/music.dart';
 
 /// @ClassName SongRow
 /// @Description 卡片式歌曲行：圆角底卡 + 封面 + 两行信息 + 轻量圆形操作按钮。
