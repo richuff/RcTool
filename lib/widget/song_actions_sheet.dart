@@ -5,7 +5,7 @@ import 'package:rctool/controller/favorite_controller.dart';
 import 'package:rctool/controller/offline_controller.dart';
 import 'package:rctool/repository/SqlLiteConn/favorite_conn.dart';
 import 'package:rctool/repository/SqlLiteConn/playlist_conn.dart';
-import 'package:rctool/repository/entity/Music.dart';
+import 'package:rctool/repository/entity/music.dart';
 import 'package:rctool/repository/entity/playlist.dart';
 import 'package:rctool/utils/size_format.dart';
 
