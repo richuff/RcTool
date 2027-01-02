@@ -7,7 +7,7 @@ import 'package:rctool/controller/favorite_controller.dart';
 import 'package:rctool/controller/music_controller.dart';
 import 'package:rctool/repository/SqlLiteConn/favorite_conn.dart';
 import 'package:rctool/repository/SqlLiteConn/playlist_conn.dart';
-import 'package:rctool/repository/entity/Music.dart';
+import 'package:rctool/repository/entity/music.dart';
 import 'package:rctool/repository/entity/playlist.dart';
 import 'package:rctool/widget/app_scaffold.dart';
 import 'package:rctool/widget/now_playing_bar.dart';
