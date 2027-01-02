@@ -2,7 +2,7 @@ import 'package:rctool/repository/SqlLiteConn/index.dart';
 import 'package:rctool/repository/entity/music_old.dart';
 import 'package:sqflite/sqflite.dart';
 
-import '../entity/Music.dart';
+import '../entity/music.dart';
 
 
 
