@@ -9,7 +9,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../feature/theme/type_value.dart';
 import '../repository/SqlLiteConn/play_history_conn.dart';
-import '../repository/entity/Music.dart';
+import '../repository/entity/music.dart';
 import '../utils/notification_helper.dart';
 import 'offline_controller.dart';
 
