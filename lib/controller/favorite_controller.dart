@@ -2,7 +2,7 @@ import 'package:get/get.dart';
 
 import '../repository/SqlLiteConn/favorite_conn.dart';
 import '../repository/SqlLiteConn/playlist_conn.dart';
-import '../repository/entity/Music.dart';
+import '../repository/entity/music.dart';
 import '../repository/entity/playlist.dart';
 
 class FavoriteController extends GetxController {
