@@ -5,7 +5,7 @@ import 'package:get/get.dart';
 import 'package:rctool/controller/favorite_controller.dart';
 import 'package:rctool/controller/music_controller.dart';
 import 'package:rctool/repository/SqlLiteConn/music_conn.dart';
-import 'package:rctool/repository/entity/Music.dart';
+import 'package:rctool/repository/entity/music.dart';
 import 'package:rctool/widget/app_scaffold.dart';
 import 'package:rctool/widget/play_all_button.dart';
 import 'package:rctool/widget/slide_fade_in.dart';
