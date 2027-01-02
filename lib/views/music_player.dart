@@ -10,7 +10,7 @@ import 'package:rctool/widget/slide_fade_in.dart';
 
 import '../components/ms_card.dart';
 import '../components/music_list.dart';
-import '../repository/entity/Music.dart';
+import '../repository/entity/music.dart';
 
 /// @ClassName MusicPlayer
 /// @Description 听音乐页：标题 + 四个统一的快捷入口 + 正在播放卡片横向列表 + 底部紧凑播放条。
