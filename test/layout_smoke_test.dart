@@ -7,7 +7,7 @@ import 'package:get/get.dart';
 import 'package:rctool/controller/locale_controller.dart';
 import 'package:rctool/controller/wallpaper_controller.dart';
 import 'package:rctool/repository/SqlLiteConn/play_history_conn.dart';
-import 'package:rctool/repository/entity/Music.dart';
+import 'package:rctool/repository/entity/music.dart';
 import 'package:rctool/service/live2d_model_library.dart';
 import 'package:rctool/utils/lrc_parser.dart';
 import 'package:rctool/utils/my_message.dart';
