@@ -7,7 +7,7 @@ import 'package:rctool/controller/music_controller.dart';
 import 'package:rctool/feature/design/icon_button_no_ripple.dart';
 import 'package:rctool/routers/route_path.dart';
 import 'package:rctool/utils/notification_helper.dart';
-import 'package:rctool/repository/entity/Music.dart';
+import 'package:rctool/repository/entity/music.dart';
 
 /// @ClassName MusicList
 /// @Description 听音乐页底部播放条：紧凑单行布局（封面 + 歌名 + 上一首/播放/下一首 + 队列），
