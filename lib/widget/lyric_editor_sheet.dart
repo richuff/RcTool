@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
 import 'package:rctool/repository/SqlLiteConn/lyric_conn.dart';
-import 'package:rctool/repository/entity/Music.dart';
+import 'package:rctool/repository/entity/music.dart';
 import 'package:rctool/repository/entity/lyric.dart';
 import 'package:rctool/utils/lrc_parser.dart';
 import 'package:rctool/widget/slide_fade_in.dart';
